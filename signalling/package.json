@@ -1,0 +1,13 @@
+{
+  "name": "assistme-signalling",
+  "version": "1.0.0",
+  "description": "WebSocket signalling server for AssistMe",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.17.0"
+  }
+}
